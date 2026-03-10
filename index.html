@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML GRAFIS SVG ARIQA TMD 4B</title>
+</head>
+<body>
+
+<!--Persegi panjang biru-->
+<svg width="300" height="160" xmlns="http://www.w3.org/2000/svg">
+    
+  <rect x="20" y="20"
+    width="260" height="120" fill="blue" fill-opacity="0.7"
+    stroke="red" stroke-width="5" stroke-dasharray="10,5" />
+</svg>
+
+<!--Lingkaran SVG-->
+<svg height="200" width="400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" x2="100%" y1="0%" y2="0%">
+      <stop offset="0%" stop-color="yellow" />
+      <stop offset="100%" stop-color="red" />
+    </linearGradient>
+  </defs>
+
+  <circle cx="200" cy="100" r="90" fill="url(#grad1)" />
+  <text x="200" y="115" fill="#ffffff" font-size="60" font-family="Verdana" text-anchor="middle">SVG</text>
+</svg>
+
+<!--Persegi hijau-->
+<svg width="300" height="200">
+<defs>
+  <filter id="shadow">
+    <feDropShadow dx="5" dy="5" stdDeviation="4" flood-opacity="0.5"/>
+  </filter>
+</defs>
+
+<rect x="50" y="50"
+      width="120" height="120"
+      fill="green"
+      stroke="black" stroke-width="3"
+      filter="url(#shadow)" />
+</svg>
+
+</body>
+</html>
+
+
